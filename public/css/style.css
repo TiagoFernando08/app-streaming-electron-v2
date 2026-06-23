@@ -137,6 +137,14 @@ select option { background: var(--surface); }
   margin-bottom: 32px;
 }
 
+/* Logo no formulário de login */
+.login-box .login-logo {
+  display: block;
+  margin: 0 auto 18px;
+  width: 160px;
+  height: auto;
+}
+
 #form-login {
   display: flex;
   flex-direction: column;
